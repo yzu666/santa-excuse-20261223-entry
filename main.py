@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "Ho ho ho, sorry, kiddo — the elves turned on autocorrect, "
-    "so your pony became a potato. I put a saddle on him "
-    "and hoped you wouldn't notice."
+    "Ho ho ho, sorry, kiddo — the elves outsourced to a delivery app, "
+    "it gave your bike to a raccoon, so you got his acorn stash instead; "
+    "I still owe him five stars and a sandwich."
 )
 
 
